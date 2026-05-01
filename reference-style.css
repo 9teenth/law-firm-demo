@@ -1,0 +1,203 @@
+/* =====================
+   GLOBAL (Mobile First)
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* =====================
+   NAVBAR (Mobile)
+===================== */
+header {
+    background: #0a192f;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+/* Hidden menu (mobile default) */
+.nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: #0a192f;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    transition: right 0.3s ease;
+}
+
+.nav-links.active {
+    right: 0;
+}
+
+.nav-links ul {
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 15px 0;
+    text-align: center;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Icons */
+.hgi-menu-01,
+.hgi-cancel-01 {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =====================
+   HERO (Mobile)
+===================== */
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+    background: #0a192f;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 1.8rem;
+}
+
+/* =====================
+   SERVICES (Mobile)
+===================== */
+.services {
+    padding: 30px 20px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* stack */
+    gap: 20px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 20px;
+}
+
+/* =====================
+   ABOUT / TEAM (Mobile)
+===================== */
+.our-team {
+    padding: 20px;
+}
+
+.our-team-cards,
+.our-team-texts {
+    margin-bottom: 20px;
+}
+
+/* =====================
+   FOOTER (Mobile)
+===================== */
+footer {
+    background: #0a192f;
+    color: #fff;
+    padding: 20px;
+}
+
+/* =====================
+   TABLET (≥ 700px)
+===================== */
+@media (min-width: 700px) {
+
+    /* Navbar becomes horizontal */
+    .nav-links {
+        position: static;
+        height: auto;
+        width: auto;
+        flex-direction: row;
+        display: flex;
+        background: none;
+        padding: 0;
+    }
+
+    .nav-links ul {
+        display: flex;
+        gap: 20px;
+    }
+
+    .nav-links li {
+        margin: 0;
+    }
+
+    /* Hide hamburger icons */
+    .hgi-menu-01,
+    .hgi-cancel-01 {
+        display: none;
+    }
+
+    /* Hero scales up */
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    /* Services grid expands */
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================
+   DESKTOP (≥ 1024px)
+===================== */
+@media (min-width: 1024px) {
+
+    .navbar {
+        padding: 20px 8%;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .services {
+        padding: 50px 10%;
+    }
+
+    .our-team {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 20px;
+    }
+}

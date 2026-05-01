@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hulio's Chambers | Professional Legal Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css">
+    <link rel="icon" href="images/logo.jpg" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="images/logo.jpg" alt="Logo" width="40px" height="40px"/>
+            <div class="logo">HULIO'S CHAMBERS</div>
+            <div class="nav-links" id="nav-links">
+                <i class="hgi hgi-stroke hgi-rounded hgi-cancel-01" onClick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><button class="btn-call"><a href="tel:+1 617-470-44059">Call Us</a></button></li>
+                </ul>
+            </div>
+            <i class="hgi hgi-stroke hgi-rounded hgi-menu-01" onClick="showMenu()"></i>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Expert Legal Counsel in the Heart of Berlin</h1>
+            <p>Discreet, practical advice with a focus on client advocacy and protection.</p>
+            <a href="tel:+1 617-470-44059" class="cta-button">Call To Book a Consultation</a>
+            <a href="mailto: kelvinkhulio653@gmail.com" class="cta-button">E-Mail To Book a Consultation</a>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Our Areas of Practice</h2>
+        <p>Legal solutions taylored and delivered by experienced and seasoned solicitors</p>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="hgi hgi-stroke hgi-rounded hgi-balance-scale"></i>
+                <h3>Corporate Law</h3>
+                <p>Mergers, acquisitions, and business structuring led by Senior Partner Fred Hackney.</p>
+            </div>
+            <div class="service-card">
+                <i class="hgi hgi-stroke hgi-rounded hgi-shield-02"></i>
+                <h3>Civil Litigation</h3>
+                <p>Dispute resolution and regulatory defense with a focus on pragmatic outcomes.</p>
+            </div>
+            <div class="service-card">
+                <i class="hgi hgi-stroke hgi-rounded hgi-user-group"></i>
+                <h3>Employment Law</h3>
+                <p>Contract disputes and HR compliance handled with sensitivity and expertise.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="choose-us">
+        <h2>Why Choose Us</h2>
+        <br>
+        <div class="choose-us-cards">
+            <i class="hgi hgi-stroke hgi-rounded hgi-time-01"></i>
+            <h3>Responsive Service</h3>
+            <p>Timely response within 2 business hours</p>
+        </div>
+            <br>
+        <div class="choose-us-cards">
+             <i class="hgi hgi-stroke hgi-rounded hgi-shield-02"></i>
+            <h3>Complete Discretion</h3>
+            <p>Client confidentiality is our top most priority</p>
+        </div>
+            <br>
+        <div class="choose-us-cards">
+            <i class="hgi hgi-stroke hgi-rounded hgi-award-01"></i>
+            <h3>Proven Expertise</h3>
+            <p>Decades of combined experience</p>
+        </div>
+        
+    </section>
+
+    <footer>
+            <h3><i class="hgi hgi-stroke hgi-rounded hgi-balance-scale"></i><span>&nbsp;</span>Hulio's Chambers</h3>
+            <br>
+            <p>Respected solicitors providing expert legal counsel in Germany</p>
+            <br />
+            <br />
+            <div class="footer-contact">
+                <h3>Location & Contact</h3>
+            <ul>
+                <li>Pappelallee, Germnay</li>
+                <li><a href="tel:+1 617-470-44059">+1 617-470-44059</a></li>
+                <li><a href="mailto: kelvinkhulio653@gmail.com">E - Mail Us </a></li>
+            </ul>
+            </div>
+            <br />
+            <div>
+                <h3>Working Hours</h3>
+                <ul>
+                    <li>Monday - Friday</li>
+                    <li>9:00am - 6:00pm </li>
+                </ul>
+            </div>
+            <br />
+        <hr />
+        <p>&copy; 2026 Hulio's Chambers. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const navLink = document.getElementById("nav-links");
+
+        function showMenu() {
+            navLink.classList.add("active");
+        }
+
+        function hideMenu() {
+            navLink.classList.remove("active");
+        }
+    </script>
+</body>
+</html>
